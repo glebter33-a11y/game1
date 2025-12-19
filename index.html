@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Мультиплеер Шутер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1>🚀 2D Мультиплеер Шутер</h1>
+            <div class="stats">
+                <div id="health">Здоровье: 100%</div>
+                <div id="players">Игроков онлайн: 1</div>
+            </div>
+        </div>
+        
+        <div class="game-container">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div class="controls">
+                <h3>Управление:</h3>
+                <p>WASD - Движение</p>
+                <p>Мышь - Наведение</p>
+                <p>ЛКМ - Стрельба</p>
+                <div class="player-count" id="playerCount">Ожидание игроков...</div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>Как играть:</h3>
+            <p>1. Уничтожайте других игроков</p>
+            <p>2. Избегайте пуль противников</p>
+            <p>3. При смерти респавнитесь в случайном месте</p>
+            <p>4. Приглашайте друзей по ссылке</p>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
